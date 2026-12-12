@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mozareda653-maker.github.io/daleel-alexandria/sitemap.xml

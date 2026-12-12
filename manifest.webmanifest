@@ -1,0 +1,20 @@
+{
+  "name": "دليل إسكندرية",
+  "short_name": "دليل إسكندرية",
+  "description": "دليل الأعمال والخدمات في الإسكندرية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf7f0",
+  "theme_color": "#075059",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
